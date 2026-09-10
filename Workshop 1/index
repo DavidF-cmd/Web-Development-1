@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite Animal</title>
+
+   <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <h1>My Favourite Animal!</h1>
+
+    <p>
+        Hi! My name is David and I am a student in web development.
+        My favourite animal is the penguin.
+    </p>
+
+    <img src="pengun.jpg" alt="A solitary penguin" width="300" height="300">
+
+    <p>
+        <a href="https://en.wikipedia.org/wiki/Penguin" target="_blank">
+            Learn more about penguins
+        </a>
+    </p>
+
+</body>
+</html>
