@@ -60,7 +60,7 @@ Add at least one screenshot of your working application.
 
 Example:
 
-![Screenshot of the application] <img width="1639" height="906" alt="Code_iYs3CasDGE" src="https://github.com/user-attachments/assets/b5d826c5-738f-48e6-b460-28ea3abc2142" />
+![Screenshot of the application] <img width="1530" height="773" alt="Screenshot 2026-12-02 225744" src="https://github.com/user-attachments/assets/e5f60f08-9d3d-4276-997f-e0b6ddecc7a7" />
 
 ## Known issues / limitations
 
