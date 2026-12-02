@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<HTML lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Workshop 8</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="ws8">
+    <h1>Weather APP</h1>
+    <hr />
+    <p>You can find the weather data for any of the listed countries, or search for a specific place using the input field. 
+        <br>There are also options for the weather provided in hourly intervals and air pollution</p>
+
+    <p>Select a city from the list:</p>
+    <select name="mySelect" id="cityMenu" onchange="selectCity()">
+        <option value="Helsinki">Helsinki</option>
+        <option value="Stockholm">Stockholm</option>
+        <option value="Rome">Rome</option>
+        <option value="New York">New York</option>
+    </select>
+    <p>Or enter a search term: <input id="citysearch" /><button id="search">Search</button></p>
+    <div id="weatherdata">Weather information will appear here.</div>
+
+    <!--This is a comment. Comments are not displayed in the browser-->
+    <button id="fetchWeather" onclick="getWeather()">Fetch data</button>
+
+    <p>If you would like detailed weather data (at intervals), first enter the name of the city or place you would like to find: <input id="geoLocation" placeholder="Enter city name..."> <button type="button" id="searchCoordinates">Get coordinates</button>
+    <div id="coordinates">Coordinates will appear here.</div>
+    
+    <p>Enter coordinates in their respective boxes:
+        <input id="latitude" placeholder="Enter latitude here...">
+        <input id="longitude" placeholder="Enter longitude here...">
+        <button type="button" id="fetchForecast">Get forecast</button>
+    </p>
+
+    <div id="forecast">Weather forecast will appear here.</div>
+
+    <p>Select the forecast you want:</p>
+
+    <button type="button" id="fetchCurrent">Current weather</button>
+    <button type="button" id="fetchHourly">Hourly forecast</button>
+    <button type="button" id="fetchPollution">Air Pollution</button>
+    
+
+    <h3>Current weather</h3>
+    <div id="currentWeather">Current weather will appear here.</div>
+
+    <h3>Hourly forecast</h3>
+    <div id="hourlyForecast">Hourly forecast will appear here.</div>
+
+    <h3>Air Pollution</h3>
+    <div id="airPollution">Air pollution data will appear here.</div>
+
+    
+
+    
+
+</body>
+
+</html>
